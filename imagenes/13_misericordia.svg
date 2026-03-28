@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#FFD700" letter-spacing="2">LA MISERICORDIA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="185" fill="#F5E6C8" opacity="0.5" rx="3"/>
+  <!-- Road path -->
+  <path d="M60 245 Q140 235 220 248 Q200 310 180 380 Q160 418 140 418 Q120 418 100 380 Q80 310 60 245Z" fill="#D4A574" opacity="0.25"/>
+  <path d="M14 362 Q140 348 266 360 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <!-- Stars -->
+  <text x="38" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <!-- FALLEN FIGURE on ground - clear -->
+  <!-- Body lying down -->
+  <path d="M55 310 Q90 300 140 305 Q160 306 175 310 L170 326 Q150 320 125 318 Q98 316 60 322Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <!-- Fallen person head -->
+  <ellipse cx="55" cy="310" rx="16" ry="14" fill="#C8956A" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M42 304 Q46 293 55 291 Q64 293 67 304" fill="#6B3A00"/>
+  <!-- Fallen person robe -->
+  <path d="M58 324 Q80 318 125 320 Q150 322 170 328 L165 348 Q140 342 112 340 Q86 338 62 344Z" fill="#8B0000" opacity="0.7"/>
+  <!-- Fallen outstretched arm -->
+  <path d="M175 318 Q196 312 212 308" fill="none" stroke="#D4A574" stroke-width="8" stroke-linecap="round"/>
+  <path d="M210 302 Q218 298 224 302 Q230 308 226 316 Q221 322 213 320 Q206 318 205 312Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <!-- SAMARITAN FIGURE leaning over helping - clear inclined posture -->
+  <!-- Head -->
+  <ellipse cx="165" cy="262" rx="15" ry="17" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M152 255 Q156 241 165 239 Q174 241 178 255" fill="#8B4513"/>
+  <circle cx="161" cy="260" r="2" fill="#5A3010"/><circle cx="169" cy="260" r="2" fill="#5A3010"/>
+  <!-- Body strongly inclined forward (helping gesture) -->
+  <path d="M150 279 Q135 310 128 345 Q158 345 175 345 Q182 310 179 279 Z" fill="#B8860B" stroke="#8B6914" stroke-width="1.5"/>
+  <!-- Arms reaching down to help - both arms extended down clearly -->
+  <path d="M150 295 Q132 315 118 328" fill="none" stroke="#B8860B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110 322 Q103 328 105 338 Q109 346 119 346 Q129 344 130 336 Q131 327 124 322Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="112" y1="324" x2="116" y2="342" stroke="#5A3010" stroke-width="1"/>
+  <line x1="120" y1="322" x2="122" y2="340" stroke="#5A3010" stroke-width="1"/>
+  <path d="M179 292 Q185 302 183 312" fill="none" stroke="#B8860B" stroke-width="8" stroke-linecap="round"/>
+  <!-- Oil and wine bottles nearby -->
+  <path d="M218 290 L218 320 Q218 328 226 328 L240 328 Q248 328 248 320 L248 290 Z" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+  <rect x="218" y="286" width="30" height="8" fill="#B8860B" rx="3" stroke="#8B6914" stroke-width="1"/>
+  <path d="M228 278 L232 278 Q234 281 232 286 L220 286" fill="none" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- Donkey suggestion far right -->
+  <ellipse cx="248" cy="350" rx="14" ry="9" fill="#8B6914" stroke="#6B4F10" stroke-width="1.5"/>
+  <circle cx="258" cy="343" r="7" fill="#8B6914" stroke="#6B4F10" stroke-width="1.5"/>
+  <line x1="243" y1="359" x2="241" y2="376" stroke="#8B6914" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="250" y1="359" x2="248" y2="376" stroke="#8B6914" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Compassion rays from helper to fallen -->
+  <g stroke="#FFD700" stroke-width="1" opacity="0.3">
+    <line x1="148" y1="272" x2="90" y2="308"/>
+    <line x1="152" y1="280" x2="95" y2="318"/>
+  </g>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Mateo 5:7</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XIII ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

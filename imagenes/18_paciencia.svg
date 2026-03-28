@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#FFD700" letter-spacing="2">LA PACIENCIA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#1A0A00" opacity="0.6" rx="3"/>
+  <!-- Dark earth above ground line -->
+  <path d="M14 195 Q140 182 266 193 L266 255 Q140 245 14 255Z" fill="#3D2008" stroke="#2A1504" stroke-width="1"/>
+  <!-- Ground layer -->
+  <path d="M14 250 Q140 238 266 248 L266 418 L14 418 Z" fill="#5D3A1A" stroke="#3D2008" stroke-width="1"/>
+  <!-- Grass on top of ground -->
+  <path d="M14 250 Q140 238 266 248" fill="none" stroke="#3A7A20" stroke-width="3"/>
+  <!-- SEED underground - clearly visible, glowing -->
+  <ellipse cx="140" cy="220" rx="20" ry="14" fill="#8B6914" stroke="#B8860B" stroke-width="2"/>
+  <ellipse cx="140" cy="220" rx="12" ry="8" fill="#D4A017"/>
+  <!-- Root emerging from seed -->
+  <path d="M140 234 Q138 248 135 256" fill="none" stroke="#5D3A1A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 234 Q143 248 144 258" fill="none" stroke="#5D3A1A" stroke-width="2" stroke-linecap="round"/>
+  <!-- Light rays illuminating seed from above (hope) -->
+  <g stroke="#FFD700" stroke-width="1.2" opacity="0.4">
+    <line x1="140" y1="195" x2="140" y2="210"/><line x1="128" y1="197" x2="134" y2="210"/>
+    <line x1="152" y1="197" x2="146" y2="210"/>
+  </g>
+  <!-- Horizon - SUN RISING (patient waiting) - warm dawn colors -->
+  <path d="M14 140 Q80 130 140 128 Q200 130 266 140 L266 195 Q200 190 140 188 Q80 190 14 195Z" fill="#FF8800" opacity="0.2"/>
+  <!-- Dawn horizon glow -->
+  <path d="M14 170 Q80 162 140 160 Q200 162 266 170" fill="none" stroke="#FF8800" stroke-width="2" opacity="0.5"/>
+  <!-- Rising sun semicircle at horizon -->
+  <path d="M100 195 Q100 165 140 162 Q180 165 180 195" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+  <path d="M112 195 Q112 172 140 169 Q168 172 168 195" fill="#FFE44D" opacity="0.8"/>
+  <!-- Sun rays above horizon -->
+  <g stroke="#FFA500" stroke-width="1.8" opacity="0.7">
+    <line x1="140" y1="162" x2="140" y2="142"/><line x1="162" y1="168" x2="172" y2="152"/>
+    <line x1="176" y1="182" x2="192" y2="175"/><line x1="118" y1="168" x2="108" y2="152"/>
+    <line x1="104" y1="182" x2="88" y2="175"/>
+  </g>
+  <!-- Stars in dark sky (night still partly) -->
+  <text x="48" y="85" font-family="serif" font-size="12" fill="#FFD700" opacity="0.7">✦</text>
+  <text x="215" y="85" font-family="serif" font-size="12" fill="#FFD700" opacity="0.7">✦</text>
+  <text x="82" y="75" font-family="serif" font-size="10" fill="#FFD700" opacity="0.6">✦</text>
+  <text x="178" y="75" font-family="serif" font-size="10" fill="#FFD700" opacity="0.6">✦</text>
+  <text x="125" y="70" font-family="serif" font-size="8" fill="#FFD700" opacity="0.5">✦</text>
+  <!-- Small green shoot emerging from ground (hope growing) -->
+  <line x1="140" y1="258" x2="140" y2="295" stroke="#3A7A20" stroke-width="3" stroke-linecap="round"/>
+  <path d="M140 275 Q150 267 158 270 Q152 278 140 280" fill="#4CAF50" stroke="#388E3C" stroke-width="1"/>
+  <path d="M140 285 Q130 277 122 280 Q128 288 140 290" fill="#388E3C" stroke="#2E7D32" stroke-width="1"/>
+  <ellipse cx="140" cy="294" rx="5" ry="7" fill="#66BB6A" stroke="#4CAF50" stroke-width="1"/>
+  <!-- Person kneeling in soil watching and waiting -->
+  <ellipse cx="68" cy="270" rx="11" ry="13" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M57 264 Q61 252 68 250 Q75 252 79 264" fill="#6B3A00"/>
+  <circle cx="64" cy="268" r="1.8" fill="#5A3010"/><circle cx="72" cy="268" r="1.8" fill="#5A3010"/>
+  <!-- Person bowed looking at ground (waiting) -->
+  <path d="M57 283 Q52 305 50 328 L86 328 Q84 305 79 283Z" fill="#8B0000" stroke="#6B0000" stroke-width="1"/>
+  <path d="M57 295 Q45 298 40 310 L58 310Z" fill="#8B0000"/>
+  <path d="M79 295 Q91 298 95 310 L77 310Z" fill="#8B0000"/>
+  <!-- Arms hanging patient, hand pointing to ground/seed -->
+  <path d="M57 298 Q47 310 42 322" fill="none" stroke="#8B0000" stroke-width="8" stroke-linecap="round"/>
+  <path d="M35 317 Q30 323 33 331 Q37 338 46 337 Q54 336 55 328 Q56 320 48 317Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <!-- Label for seed -->
+  <text x="162" y="225" font-family="Georgia,serif" font-size="9" fill="#FFD700" opacity="0.7" font-style="italic">semilla</text>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Santiago 1:3-4</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XVIII ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#FFD700" letter-spacing="2">LA HUMILDAD</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <!-- Large radiant sun -->
+  <circle cx="140" cy="160" r="50" fill="#FFE44D" stroke="#FFA500" stroke-width="1.5"/>
+  <circle cx="140" cy="160" r="38" fill="#FFD700" stroke="#FFB800" stroke-width="1"/>
+  <circle cx="140" cy="160" r="28" fill="#FFEE88"/>
+  <g stroke="#FFA500" stroke-width="2.5" opacity="0.8">
+    <line x1="140" y1="100" x2="140" y2="82"/><line x1="176" y1="114" x2="190" y2="100"/>
+    <line x1="192" y1="148" x2="210" y2="146"/><line x1="176" y1="184" x2="190" y2="198"/>
+    <line x1="140" y1="198" x2="140" y2="216"/><line x1="104" y1="184" x2="90" y2="198"/>
+    <line x1="88" y1="148" x2="70" y2="146"/><line x1="104" y1="114" x2="90" y2="100"/>
+    <line x1="162" y1="104" x2="170" y2="90"/><line x1="118" y1="104" x2="110" y2="90"/>
+  </g>
+  <!-- Stars -->
+  <text x="38" y="96" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="222" y="96" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="30" y="150" font-family="serif" font-size="9" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="232" y="150" font-family="serif" font-size="9" fill="#B8860B" opacity="0.6">✦</text>
+  <!-- Pillars -->
+  <rect x="28" y="200" width="22" height="140" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <rect x="22" y="192" width="34" height="14" fill="#1B3A6B" rx="2"/>
+  <rect x="22" y="338" width="34" height="10" fill="#1B3A6B" rx="1"/>
+  <line x1="35" y1="206" x2="35" y2="338" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="41" y1="206" x2="41" y2="338" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="47" y1="206" x2="47" y2="338" stroke="#2A4F8F" stroke-width="1.2"/>
+  <rect x="230" y="200" width="22" height="140" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <rect x="224" y="192" width="34" height="14" fill="#1B3A6B" rx="2"/>
+  <rect x="224" y="338" width="34" height="10" fill="#1B3A6B" rx="1"/>
+  <line x1="235" y1="206" x2="235" y2="338" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="241" y1="206" x2="241" y2="338" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="247" y1="206" x2="247" y2="338" stroke="#2A4F8F" stroke-width="1.2"/>
+  <!-- LARGE praying hands in foreground - very clear -->
+  <!-- Left hand -->
+  <path d="M82 232 Q76 244 74 262 Q72 282 78 298 Q84 312 94 316 Q104 320 112 316 Q120 312 122 300 L124 272 Q126 252 124 236 Q122 222 114 218 Q104 214 82 232Z" fill="#D4A574" stroke="#5A3010" stroke-width="2"/>
+  <path d="M82 232 Q80 215 83 200 Q85 188 91 185 Q98 185 100 200 Q102 215 102 232" fill="#C89060" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M100 230 Q99 214 100 200 Q101 189 107 186 Q113 186 114 200 Q115 213 113 228" fill="#C89060" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M112 232 Q112 218 113 205 Q114 195 119 192 Q124 192 125 205 Q126 217 124 230" fill="#C89060" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M78 248 Q98 242 124 248" fill="none" stroke="#5A3010" stroke-width="1.2" opacity="0.6"/>
+  <!-- Right hand -->
+  <path d="M198 232 Q204 244 206 262 Q208 282 202 298 Q196 312 186 316 Q176 320 168 316 Q160 312 158 300 L156 272 Q154 252 156 236 Q158 222 166 218 Q176 214 198 232Z" fill="#D4A574" stroke="#5A3010" stroke-width="2"/>
+  <path d="M198 232 Q200 215 197 200 Q195 188 189 185 Q182 185 180 200 Q178 215 178 232" fill="#C89060" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M180 230 Q181 214 180 200 Q179 189 173 186 Q167 186 166 200 Q165 213 167 228" fill="#C89060" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M168 232 Q168 218 167 205 Q166 195 161 192 Q156 192 155 205 Q154 217 156 230" fill="#C89060" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M202 248 Q182 242 156 248" fill="none" stroke="#5A3010" stroke-width="1.2" opacity="0.6"/>
+  <!-- Small kneeling figure behind hands -->
+  <ellipse cx="140" cy="326" rx="11" ry="12" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/>
+  <path d="M129 320 Q132 312 140 310 Q148 312 151 320" fill="#6B3A00"/>
+  <path d="M129 338 Q127 355 125 376 L155 376 Q153 355 151 338 Z" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <!-- Kneeling legs -->
+  <path d="M125 370 Q114 374 108 380 L126 380 Z" fill="#CC2200"/>
+  <path d="M155 370 Q166 374 172 380 L154 380 Z" fill="#CC2200"/>
+  <!-- Small shoot from ground -->
+  <line x1="140" y1="378" x2="140" y2="392" stroke="#3A7A20" stroke-width="2.5"/>
+  <path d="M140 386 Q148 380 154 383" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <path d="M140 386 Q132 380 126 383" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <path d="M14 382 Q140 368 266 380 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Filipenses 2:3</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ V ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

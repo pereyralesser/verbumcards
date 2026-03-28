@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#FFD700" letter-spacing="2">LA INTEGRIDAD</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="185" fill="#EEF4FF" opacity="0.5" rx="3"/>
+  <!-- Sun rays - truth light -->
+  <circle cx="140" cy="110" r="40" fill="#FFE44D" opacity="0.4"/>
+  <circle cx="140" cy="110" r="28" fill="#FFD700" stroke="#FFA500" stroke-width="1.5"/>
+  <circle cx="140" cy="110" r="20" fill="#FFE88A"/>
+  <g stroke="#FFA500" stroke-width="2" opacity="0.8">
+    <line x1="140" y1="72" x2="140" y2="58"/><line x1="162" y1="80" x2="172" y2="67"/>
+    <line x1="176" y1="100" x2="190" y2="96"/><line x1="118" y1="80" x2="108" y2="67"/>
+    <line x1="104" y1="100" x2="90" y2="96"/>
+  </g>
+  <text x="38" y="85" font-family="serif" font-size="9" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="85" font-family="serif" font-size="9" fill="#B8860B" opacity="0.6">✦</text>
+  <!-- BALANCED SCALE - large and clear, perfectly balanced -->
+  <!-- Scale pole -->
+  <line x1="140" y1="155" x2="140" y2="245" stroke="#8B6914" stroke-width="6" stroke-linecap="round"/>
+  <!-- Scale base -->
+  <rect x="120" y="243" width="40" height="10" fill="#8B6914" stroke="#6B4F10" stroke-width="1" rx="3"/>
+  <rect x="112" y="252" width="56" height="8" fill="#B8860B" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <!-- Scale crossbeam - perfectly horizontal -->
+  <rect x="62" y="183" width="156" height="7" fill="#B8860B" stroke="#8B6914" stroke-width="1" rx="3"/>
+  <!-- Scale pivot -->
+  <circle cx="140" cy="186" r="8" fill="#FFD700" stroke="#B8860B" stroke-width="2"/>
+  <!-- Left pan strings -->
+  <line x1="80" y1="190" x2="68" y2="225" stroke="#B8860B" stroke-width="1.5"/>
+  <line x1="100" y1="190" x2="108" y2="225" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- Left pan -->
+  <path d="M58 225 Q68 220 80 222 Q94 224 108 220 Q106 238 84 242 Q62 240 58 225Z" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- On left pan: an open book (Word of God) -->
+  <path d="M66 228 L84 224 L102 228 L102 238 L84 234 L66 238Z" fill="#F5F0E0" stroke="#8B6914" stroke-width="1"/>
+  <line x1="84" y1="224" x2="84" y2="234" stroke="#8B0000" stroke-width="1"/>
+  <line x1="70" y1="229" x2="83" y2="226" stroke="#C0A882" stroke-width="0.8"/>
+  <line x1="85" y1="226" x2="100" y2="229" stroke="#C0A882" stroke-width="0.8"/>
+  <!-- Right pan strings -->
+  <line x1="180" y1="190" x2="172" y2="225" stroke="#B8860B" stroke-width="1.5"/>
+  <line x1="200" y1="190" x2="212" y2="225" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- Right pan (at exact same height = balanced!) -->
+  <path d="M172 225 Q182 220 194 222 Q208 224 222 220 Q220 238 198 242 Q176 240 172 225Z" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- On right pan: a heart (actions/deeds) -->
+  <path d="M192 228 C192 228 178 222 178 216 C178 212 182 210 186 212 C188 213 192 217 192 217 C192 217 196 213 198 212 C202 210 206 212 206 216 C206 222 192 228 192 228Z" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <!-- Label YES/NO - the "sea sí, sí" reference -->
+  <!-- Mouth saying YES clearly -->
+  <ellipse cx="70" cy="325" rx="14" ry="16" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M56 318 Q60 304 70 302 Q80 304 84 318" fill="#6B3A00"/>
+  <circle cx="66" cy="323" r="2" fill="#5A3010"/>
+  <circle cx="74" cy="323" r="2" fill="#5A3010"/>
+  <!-- Open mouth saying YES -->
+  <path d="M62 330 Q70 340 78 330" fill="#8B0000" stroke="#5A3010" stroke-width="1.5"/>
+  <text x="60" y="358" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#3A7A20" font-weight="bold">SÍ</text>
+  <!-- Mouth saying NO -->
+  <ellipse cx="210" cy="325" rx="14" ry="16" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M196 318 Q200 304 210 302 Q220 304 224 318" fill="#5A3010"/>
+  <circle cx="206" cy="323" r="2" fill="#5A3010"/>
+  <circle cx="214" cy="323" r="2" fill="#5A3010"/>
+  <!-- Closed mouth for NO -->
+  <path d="M204 330 Q210 333 216 330" fill="none" stroke="#5A3010" stroke-width="1.5"/>
+  <text x="210" y="358" text-anchor="middle" font-family="Georgia,serif" font-size="12" fill="#8B0000" font-weight="bold">NO</text>
+  <!-- Arrow between them suggesting coherence -->
+  <line x1="88" y1="338" x2="192" y2="338" stroke="#B8860B" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <path d="M186 334 L194 338 L186 342Z" fill="#B8860B"/>
+  <path d="M94 334 L86 338 L94 342Z" fill="#B8860B"/>
+  <path d="M14 365 Q140 351 266 363 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Mateo 5:37</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XXII ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#FFD700" letter-spacing="2">LA TEMPLANZA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <!-- Stars -->
+  <text x="40" y="88" font-family="serif" font-size="12" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="222" y="88" font-family="serif" font-size="12" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="30" y="140" font-family="serif" font-size="9" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="232" y="140" font-family="serif" font-size="9" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="40" y="195" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="222" y="195" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <!-- Wings -->
+  <path d="M140 140 Q112 128 86 138 Q100 148 118 146 Q130 144 137 145Z" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <path d="M140 140 Q168 128 194 138 Q180 148 162 146 Q150 144 143 145Z" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <path d="M140 140 Q108 124 80 136 Q96 147 116 146" fill="#FFD700" opacity="0.6"/>
+  <path d="M140 140 Q172 124 200 136 Q184 147 164 146" fill="#FFD700" opacity="0.6"/>
+  <path d="M100 143 Q88 136 80 140" fill="none" stroke="#8B0000" stroke-width="1.5"/>
+  <path d="M118 145 Q106 138 98 141" fill="none" stroke="#8B0000" stroke-width="1.5"/>
+  <path d="M180 143 Q192 136 200 140" fill="none" stroke="#8B0000" stroke-width="1.5"/>
+  <path d="M162 145 Q174 138 182 141" fill="none" stroke="#8B0000" stroke-width="1.5"/>
+  <!-- Nimbus + head -->
+  <circle cx="140" cy="126" r="24" fill="none" stroke="#FFD700" stroke-width="2"/>
+  <circle cx="140" cy="126" r="19" fill="#FFE89A" opacity="0.4"/>
+  <ellipse cx="140" cy="126" rx="16" ry="18" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M124 118 Q128 104 140 102 Q152 104 156 118" fill="#C8A050"/>
+  <circle cx="136" cy="124" r="2.5" fill="#5A3010"/><circle cx="144" cy="124" r="2.5" fill="#5A3010"/>
+  <path d="M135 133 Q140 137 145 133" fill="none" stroke="#5A3010" stroke-width="1.5"/>
+  <!-- Body robe -->
+  <path d="M124 144 Q120 192 116 252 L164 252 Q160 192 156 144 Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <rect x="118" y="192" width="44" height="8" fill="#B8860B" rx="2" stroke="#8B6914" stroke-width="0.5"/>
+  <!-- LEFT arm + RED jug (hot water) - very clear -->
+  <path d="M124 162 Q100 172 82 184" fill="none" stroke="#1B3A6B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Red jug - clear shape -->
+  <path d="M58 170 L58 215 Q58 225 68 225 L84 225 Q94 225 94 215 L94 170 Z" fill="#CC2200" stroke="#8B0000" stroke-width="2"/>
+  <ellipse cx="76" cy="170" rx="18" ry="6" fill="#AA1800" stroke="#8B0000" stroke-width="1.5"/>
+  <ellipse cx="76" cy="170" rx="15" ry="4" fill="#CC2200"/>
+  <path d="M94 185 Q106 182 108 190 Q106 198 94 200" fill="none" stroke="#8B0000" stroke-width="2.5"/>
+  <!-- RED water stream falling clearly -->
+  <path d="M68 225 Q65 242 62 260 Q60 275 64 285" fill="none" stroke="#CC2200" stroke-width="5" stroke-linecap="round"/>
+  <path d="M78 225 Q76 242 75 262" fill="none" stroke="#FF3300" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <!-- RIGHT arm + BLUE jug (cold water) -->
+  <path d="M156 162 Q180 172 198 184" fill="none" stroke="#1B3A6B" stroke-width="10" stroke-linecap="round"/>
+  <!-- Blue jug - clear shape -->
+  <path d="M196 250 L196 295 Q196 305 206 305 L222 305 Q232 305 232 295 L232 250 Z" fill="#1B6BB0" stroke="#0F4F8B" stroke-width="2"/>
+  <ellipse cx="214" cy="250" rx="18" ry="6" fill="#0F4F8B" stroke="#0F3870" stroke-width="1.5"/>
+  <ellipse cx="214" cy="250" rx="15" ry="4" fill="#1B6BB0"/>
+  <path d="M196 265 Q184 262 182 270 Q184 278 196 280" fill="none" stroke="#0F4F8B" stroke-width="2.5"/>
+  <!-- BLUE water received -->
+  <path d="M206 305 Q204 320 203 338" fill="none" stroke="#1B6BB0" stroke-width="4" stroke-linecap="round"/>
+  <!-- Mixing pool visible -->
+  <ellipse cx="128" cy="310" rx="38" ry="14" fill="#7B44AA" stroke="#5A2090" stroke-width="2"/>
+  <ellipse cx="128" cy="310" rx="28" ry="9" fill="#9955BB" opacity="0.6"/>
+  <text x="110" y="314" text-anchor="middle" font-family="serif" font-size="8" fill="#F0E0FF" opacity="0.8">mezcla</text>
+  <!-- Plants -->
+  <line x1="58" y1="348" x2="58" y2="316" stroke="#2E7D32" stroke-width="2.5"/>
+  <path d="M58 330 Q46 322 40 312 Q50 318 58 325" fill="#388E3C"/>
+  <path d="M58 320 Q70 312 76 302 Q66 308 58 315" fill="#43A047"/>
+  <ellipse cx="58" cy="312" rx="8" ry="10" fill="#4CAF50" stroke="#388E3C" stroke-width="1"/>
+  <line x1="210" y1="348" x2="210" y2="316" stroke="#2E7D32" stroke-width="2.5"/>
+  <path d="M210 330 Q222 322 228 312 Q218 318 210 325" fill="#388E3C"/>
+  <path d="M210 320 Q198 312 192 302 Q202 308 210 315" fill="#43A047"/>
+  <ellipse cx="210" cy="312" rx="8" ry="10" fill="#4CAF50" stroke="#388E3C" stroke-width="1"/>
+  <path d="M14 352 Q140 337 266 350 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Gálatas 5:22-23</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ VIII ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

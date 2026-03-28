@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#FFD700" letter-spacing="2">LA PUREZA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#E8F5FF" opacity="0.5" rx="3"/>
+  <text x="38" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="38" y="145" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="224" y="145" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <!-- Large HEART open, with flame inside and water around - clear symbol -->
+  <!-- Water surrounding heart -->
+  <ellipse cx="140" cy="205" rx="70" ry="60" fill="#87CEEB" stroke="#1B6BB0" stroke-width="1.5" opacity="0.5"/>
+  <!-- Water ripples -->
+  <ellipse cx="140" cy="205" rx="82" ry="70" fill="none" stroke="#1B6BB0" stroke-width="1" opacity="0.35"/>
+  <ellipse cx="140" cy="205" rx="95" ry="80" fill="none" stroke="#1B6BB0" stroke-width="0.8" opacity="0.2"/>
+  <!-- Heart - open/pure shape -->
+  <path d="M140 248 C140 248 90 215 90 185 C90 165 106 156 122 162 C130 165 140 176 140 176 C140 176 150 165 158 162 C174 156 190 165 190 185 C190 215 140 248 140 248Z" fill="#F8F0FF" stroke="#9B59B6" stroke-width="2.5"/>
+  <!-- Inner heart glow -->
+  <path d="M140 240 C140 240 104 215 104 190 C104 175 114 168 124 172 C132 175 140 183 140 183 C140 183 148 175 156 172 C166 168 176 175 176 190 C176 215 140 240 140 240Z" fill="#EDD9FF" opacity="0.7"/>
+  <!-- Flame inside heart - clean inner flame -->
+  <path d="M140 188 C145 200 152 210 149 222 C146 230 140 234 140 234 C140 234 134 230 131 222 C128 210 135 200 140 188Z" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <path d="M140 196 C144 205 148 214 146 222 C144 227 140 230 140 230 C140 230 136 227 134 222 C132 214 136 205 140 196Z" fill="#FF7700" opacity="0.85"/>
+  <path d="M140 205 C142 212 144 219 143 224 C142 227 140 229 140 229 C140 229 138 227 137 224 C136 219 138 212 140 205Z" fill="#FFD700" opacity="0.8"/>
+  <!-- Water waves clearing around heart - clear blue -->
+  <path d="M72 218 Q88 210 104 218" fill="none" stroke="#1B6BB0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M176 218 Q192 210 208 218" fill="none" stroke="#1B6BB0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M82 234 Q98 226 114 234" fill="none" stroke="#1B6BB0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M166 234 Q182 226 198 234" fill="none" stroke="#1B6BB0" stroke-width="2" stroke-linecap="round"/>
+  <!-- Pure white dove above heart -->
+  <ellipse cx="140" cy="128" rx="18" ry="11" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <circle cx="152" cy="123" r="9" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <path d="M159 123 L168 120 L166 126Z" fill="#FFA500"/>
+  <circle cx="155" cy="121" r="2" fill="#333"/>
+  <path d="M132 125 Q114 115 100 120 Q112 126 126 126Z" fill="#FFFFFF" stroke="#CCC" stroke-width="1"/>
+  <path d="M148 125 Q166 115 180 120 Q168 126 154 126Z" fill="#FFFFFF" stroke="#CCC" stroke-width="1"/>
+  <!-- Stars / light -->
+  <circle cx="96" cy="162" r="4" fill="#FFFFFF" stroke="#B8860B" stroke-width="1" opacity="0.7"/>
+  <circle cx="184" cy="162" r="4" fill="#FFFFFF" stroke="#B8860B" stroke-width="1" opacity="0.7"/>
+  <path d="M14 338 Q140 324 266 336 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Mateo 5:8</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XX ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

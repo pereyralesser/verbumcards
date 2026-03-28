@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#FFD700" letter-spacing="2">LA ALEGRÍA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#E8F5E9" opacity="0.5" rx="3"/>
+  <!-- Bright radiant sun -->
+  <circle cx="140" cy="108" r="50" fill="#FFE44D" opacity="0.4"/>
+  <circle cx="140" cy="108" r="36" fill="#FFD700" stroke="#FFA500" stroke-width="2"/>
+  <circle cx="140" cy="108" r="26" fill="#FFE88A"/>
+  <circle cx="136" cy="104" r="3" fill="#8B6914"/>
+  <circle cx="144" cy="104" r="3" fill="#8B6914"/>
+  <path d="M133 116 Q140 122 147 116" fill="none" stroke="#8B6914" stroke-width="2"/>
+  <g stroke="#FFA500" stroke-width="2.5" opacity="0.9">
+    <line x1="140" y1="62" x2="140" y2="46"/><line x1="166" y1="72" x2="176" y2="59"/>
+    <line x1="182" y1="96" x2="196" y2="91"/><line x1="175" y1="128" x2="190" y2="135"/>
+    <line x1="114" y1="72" x2="104" y2="59"/><line x1="98" y1="96" x2="84" y2="91"/>
+    <line x1="105" y1="128" x2="90" y2="135"/>
+    <line x1="158" y1="66" x2="166" y2="54"/><line x1="122" y1="66" x2="114" y2="54"/>
+  </g>
+  <!-- Flowering tree - abundant joyful -->
+  <!-- Trunk -->
+  <rect x="128" y="250" width="24" height="60" fill="#5D4037" stroke="#4E342E" stroke-width="1.5" rx="3"/>
+  <line x1="132" y1="250" x2="132" y2="310" stroke="#795548" stroke-width="1.5" opacity="0.5"/>
+  <!-- Branch left -->
+  <path d="M130 275 Q108 265 88 270" fill="none" stroke="#5D4037" stroke-width="6" stroke-linecap="round"/>
+  <!-- Branch right -->
+  <path d="M150 272 Q172 262 192 267" fill="none" stroke="#5D4037" stroke-width="6" stroke-linecap="round"/>
+  <!-- Tree canopy - very lush and joyful -->
+  <ellipse cx="140" cy="236" rx="66" ry="55" fill="#2E7D32" stroke="#1B5E20" stroke-width="1.5"/>
+  <ellipse cx="140" cy="224" rx="56" ry="46" fill="#388E3C"/>
+  <ellipse cx="140" cy="213" rx="46" ry="37" fill="#43A047"/>
+  <ellipse cx="140" cy="203" rx="35" ry="28" fill="#4CAF50"/>
+  <ellipse cx="140" cy="194" rx="24" ry="20" fill="#66BB6A"/>
+  <!-- Flowers on tree - very colorful -->
+  <circle cx="90" cy="228" r="8" fill="#FF69B4" stroke="#CC3399" stroke-width="1"/>
+  <circle cx="90" cy="228" r="4" fill="#FFD700"/>
+  <circle cx="115" cy="198" r="7" fill="#FF69B4" stroke="#CC3399" stroke-width="1"/>
+  <circle cx="115" cy="198" r="3.5" fill="#FFD700"/>
+  <circle cx="165" cy="198" r="7" fill="#FF69B4" stroke="#CC3399" stroke-width="1"/>
+  <circle cx="165" cy="198" r="3.5" fill="#FFD700"/>
+  <circle cx="190" cy="228" r="8" fill="#FF69B4" stroke="#CC3399" stroke-width="1"/>
+  <circle cx="190" cy="228" r="4" fill="#FFD700"/>
+  <circle cx="140" cy="182" r="6" fill="#FF8800" stroke="#CC5500" stroke-width="1"/>
+  <circle cx="140" cy="182" r="3" fill="#FFD700"/>
+  <!-- Fruits abundant -->
+  <circle cx="108" cy="240" r="9" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <circle cx="130" cy="245" r="8" fill="#FF8800" stroke="#CC5500" stroke-width="1"/>
+  <circle cx="152" cy="244" r="8" fill="#8B0000" stroke="#6B0000" stroke-width="1"/>
+  <circle cx="172" cy="240" r="9" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <!-- Birds in flight - joy -->
+  <path d="M52 150 Q58 143 64 150 Q58 155 52 150Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <path d="M70 138 Q76 131 82 138 Q76 143 70 138Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <path d="M200 148 Q206 141 212 148 Q206 153 200 148Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <path d="M218 132 Q224 125 230 132 Q224 137 218 132Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <!-- Figure with arms raised in joy -->
+  <ellipse cx="48" cy="320" rx="12" ry="14" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M36 313 Q40 300 48 298 Q56 300 60 313" fill="#6B3A00"/>
+  <circle cx="44" cy="318" r="1.8" fill="#5A3010"/><circle cx="52" cy="318" r="1.8" fill="#5A3010"/>
+  <!-- Big smile -->
+  <path d="M42 328 Q48 336 54 328" fill="#8B0000" stroke="#5A3010" stroke-width="1"/>
+  <path d="M36 334 Q32 355 30 375 L66 375 Q64 355 60 334Z" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <!-- Arms raised joyfully up -->
+  <path d="M36 345 Q22 330 16 318" fill="none" stroke="#CC2200" stroke-width="9" stroke-linecap="round"/>
+  <path d="M60 345 Q74 330 80 318" fill="none" stroke="#CC2200" stroke-width="9" stroke-linecap="round"/>
+  <!-- Second joyful figure right -->
+  <ellipse cx="232" cy="320" rx="12" ry="14" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M220 313 Q224 300 232 298 Q240 300 244 313" fill="#5A3010"/>
+  <circle cx="228" cy="318" r="1.8" fill="#5A3010"/><circle cx="236" cy="318" r="1.8" fill="#5A3010"/>
+  <path d="M226 328 Q232 336 238 328" fill="#8B0000" stroke="#5A3010" stroke-width="1"/>
+  <path d="M220 334 Q218 355 216 375 L248 375 Q246 355 244 334Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <path d="M220 345 Q206 330 200 318" fill="none" stroke="#1B3A6B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M244 345 Q258 330 264 318" fill="none" stroke="#1B3A6B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M14 348 Q140 333 266 346 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Juan 15:11</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XXIII ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

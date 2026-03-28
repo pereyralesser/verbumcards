@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VERBUM — 24 Cartas de la Palabra Viva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-ornament top-ornament">✦ ✦ ✦</div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">MÉTODO</p>
+      <h1 class="hero-title">VERBUM</h1>
+      <p class="hero-subtitle">Cartas de la Palabra Viva</p>
+      <div class="hero-rule"></div>
+      <blockquote class="hero-verse">
+        <span>"En el principio era el Verbo, y el Verbo era con Dios,<br>y el Verbo era Dios."</span>
+        <cite>— Juan 1:1</cite>
+      </blockquote>
+      <p class="hero-desc">Un sistema de introspección cristiana que usa el símbolo como puerta de entrada a la Palabra viva de Dios. Veinticuatro cartas. Veinticuatro virtudes del Nuevo Testamento.</p>
+      <a href="#cartas" class="hero-cta">Explorar las 24 Cartas</a>
+    </div>
+    <div class="hero-ornament bottom-ornament">✦ ✦ ✦</div>
+  </header>
+
+  <section class="about" id="metodo">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">El Método</span>
+        <h2 class="section-title">¿Qué es VERBUM?</h2>
+        <div class="title-rule"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="lead">VERBUM no es adivinación, ni esoterismo, ni predicción. Es, en su esencia, una herramienta de oración, discernimiento y encuentro personal con la Palabra viva de Dios.</p>
+          <p>Su nombre proviene del latín para <em>"La Palabra"</em> —directamente conectado con Juan 1:1, donde el Verbo es presentado como origen de toda la creación y fuente de toda sabiduría.</p>
+          <p>El método parte de una convicción central: las personas no siempre saben formular la pregunta correcta sobre lo que están viviendo. <strong>La imagen actúa como espejo</strong> que convoca lo que está en el interior; <strong>los versículos actúan como luz</strong> que orienta ese interior hacia Dios.</p>
+        </div>
+        <div class="about-pillars">
+          <div class="pillar"><div class="pillar-icon">🔥</div><h3>El Símbolo</h3><p>Cada carta contiene una imagen que invita, no que explica. El símbolo habla a lo que las palabras no siempre alcanzan.</p></div>
+          <div class="pillar"><div class="pillar-icon">📖</div><h3>La Palabra</h3><p>Cada carta tiene un versículo eje y versículos de apoyo del Nuevo Testamento como columna vertebral del concepto.</p></div>
+          <div class="pillar"><div class="pillar-icon">🙏</div><h3>Las Preguntas</h3><p>Preguntas diseñadas para no tener respuesta rápida. Generan movimiento interior, apertura y discernimiento.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cards-section" id="cartas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">El Mazo Completo</span>
+        <h2 class="section-title">Las 24 Cartas VERBUM</h2>
+        <div class="title-rule"></div>
+        <p class="section-desc">Selecciona una carta para explorar su simbolismo, versículos y preguntas de introspección.</p>
+      </div>
+      <!-- Filter tabs -->
+      <div class="filter-tabs" id="filterTabs">
+        <button class="tab active" data-filter="all">Todas (24)</button>
+        <button class="tab" data-filter="1-10">Virtudes I–X</button>
+        <button class="tab" data-filter="11-24">Virtudes XI–XXIV</button>
+      </div>
+      <div class="cards-grid" id="cardsGrid"></div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">✕</button>
+      <div class="modal-inner">
+        <div class="modal-card-side">
+          <div class="modal-card-wrap"><img id="modalImg" src="" alt="" class="modal-card-img"/></div>
+          <div class="modal-card-num" id="modalNum"></div>
+        </div>
+        <div class="modal-content-side">
+          <p class="modal-eyebrow" id="modalEyebrow">Carta</p>
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <div class="modal-rule"></div>
+          <div class="modal-verse-block">
+            <div class="modal-verse-label">Versículo Eje</div>
+            <blockquote class="modal-verse" id="modalVerse"></blockquote>
+            <cite class="modal-verse-ref" id="modalRef"></cite>
+          </div>
+          <div class="modal-symbolism"><h4 class="modal-sub">Lectura Simbólica</h4><ul id="modalSymbols"></ul></div>
+          <div class="modal-questions"><h4 class="modal-sub">Preguntas de Introspección</h4><ol id="modalQuestions"></ol></div>
+          <div class="modal-support"><h4 class="modal-sub">Versículos de Apoyo</h4><div id="modalSupport"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="how-section" id="como-usar">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag light">El Proceso</span>
+        <h2 class="section-title light">Cómo Usar VERBUM</h2>
+        <div class="title-rule light"></div>
+      </div>
+      <div class="steps-grid">
+        <div class="step"><div class="step-num">1</div><h3>Preparación</h3><p>Un momento de silencio y oración inicial. Invitar al Espíritu Santo. Soltar las preocupaciones del día.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>Selección</h3><p>Elegir la carta que llame la atención, que genere curiosidad, o que resuene con lo que se está viviendo.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>Contemplación</h3><p>Observar la carta en silencio durante 5 minutos. Dejar que la imagen trabaje sola, sin análisis apresurado.</p></div>
+        <div class="step"><div class="step-num">4</div><h3>La Palabra</h3><p>Leer el versículo eje lentamente, dos veces. Luego los versículos de apoyo. Pausa de silencio entre cada uno.</p></div>
+        <div class="step"><div class="step-num">5</div><h3>Introspección</h3><p>Responder las preguntas de una en una. No todas deben responderse. Elegir con cuál resuena más el corazón.</p></div>
+        <div class="step"><div class="step-num">6</div><h3>Cierre</h3><p>Expresar en pocas palabras lo que quedó. Cerrar con oración entregando a Dios lo que surgió en el proceso.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-ornament">✦ VERBUM ✦</div>
+    <p class="footer-verse">"La Palabra de Dios es viva y eficaz." — Hebreos 4:12</p>
+    <p class="footer-copy">Método VERBUM · 24 Cartas de la Palabra Viva · Sistema de Introspección Cristiana</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+STYLE C — Manuscrito Iluminado
+- viewBox="0 0 280 480"
+- Background: #FFF8EE (pergamino cálido)
+- Outer border: stroke="#8B6914" stroke-width="2"
+- Inner border: stroke="rgba(139,105,20,0.3)" stroke-width="1"
+- Title bar: fill="#8B0000", text fill="#FFD700", font Cinzel/Georgia bold
+- Corner ornaments ✦ in gold
+- Figures: skin #D4A574, outlines stroke="#5A3010" stroke-width="1.5"
+- Primary colors: crimson #8B0000, navy #1B3A6B, gold #B8860B, green #3A7A20
+- Hot water/fire: #CC2200 (red), Cold water: #1B6BB0 (blue)
+- Verse ref bottom: font-size="9" fill="#8B0000" italic
+- Roman numeral bottom: fill="#B8860B"
+- All figures clearly readable, bold outlines, flat fills

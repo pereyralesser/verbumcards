@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#FFD700" letter-spacing="2">LA OBEDIENCIA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#EEF0F8" opacity="0.5" rx="3"/>
+  <text x="38" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="38" y="148" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="224" y="148" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <!-- Light from above - divine light -->
+  <g stroke="#FFD700" stroke-width="1.5" opacity="0.5">
+    <line x1="140" y1="62" x2="125" y2="175"/><line x1="140" y1="62" x2="140" y2="175"/>
+    <line x1="140" y1="62" x2="155" y2="175"/>
+    <line x1="140" y1="62" x2="108" y2="175"/><line x1="140" y1="62" x2="172" y2="175"/>
+  </g>
+  <circle cx="140" cy="66" r="12" fill="#FFD700" opacity="0.6" stroke="#FFA500" stroke-width="1"/>
+  <circle cx="140" cy="66" r="6" fill="#FFE44D"/>
+  <!-- LARGE OPEN DOOR - clear symbol -->
+  <rect x="98" y="140" width="84" height="130" fill="#F5E6C8" stroke="#8B6914" stroke-width="2.5" rx="3"/>
+  <rect x="98" y="140" width="84" height="130" fill="none" stroke="#B8860B" stroke-width="1" rx="3"/>
+  <!-- Door frame ornament -->
+  <rect x="94" y="136" width="92" height="12" fill="#8B6914" rx="2"/>
+  <rect x="94" y="268" width="92" height="8" fill="#8B6914" rx="1"/>
+  <!-- Door hinges -->
+  <rect x="100" y="155" width="10" height="20" fill="#B8860B" rx="2"/>
+  <rect x="100" y="220" width="10" height="20" fill="#B8860B" rx="2"/>
+  <!-- Door knob -->
+  <circle cx="174" cy="208" r="6" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+  <!-- Doorway light spilling through (door is open) -->
+  <path d="M140 148 Q165 148 180 160 L182 262 Q165 268 140 268 Z" fill="#FFE89A" opacity="0.4"/>
+  <!-- Light rays through door -->
+  <g stroke="#FFD700" stroke-width="1" opacity="0.3">
+    <line x1="140" y1="148" x2="115" y2="290"/><line x1="155" y1="150" x2="125" y2="295"/>
+    <line x1="170" y1="158" x2="140" y2="300"/>
+  </g>
+  <!-- Door panels design -->
+  <rect x="108" y="152" width="28" height="40" fill="none" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <rect x="144" y="152" width="28" height="40" fill="none" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <rect x="108" y="200" width="28" height="60" fill="none" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <rect x="144" y="200" width="28" height="60" fill="none" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <!-- FIGURE kneeling before door - very clear kneeling posture -->
+  <ellipse cx="80" cy="218" rx="14" ry="16" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M66 211 Q70 197 80 195 Q90 197 94 211" fill="#6B3A00"/>
+  <circle cx="76" cy="216" r="2" fill="#5A3010"/><circle cx="84" cy="216" r="2" fill="#5A3010"/>
+  <path d="M74 226 Q80 230 86 226" fill="none" stroke="#5A3010" stroke-width="1.2"/>
+  <!-- Body kneeling - bent forward posture -->
+  <path d="M66 234 Q60 260 56 285 L102 285 Q100 260 94 234Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1.5"/>
+  <!-- Kneeling legs visible on ground -->
+  <path d="M56 285 Q44 292 40 300 L68 300Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <path d="M102 285 Q114 292 118 300 L90 300Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <!-- Arms extended toward door (offering/supplication) -->
+  <path d="M66 248 Q76 238 92 232" fill="none" stroke="#1B3A6B" stroke-width="9" stroke-linecap="round"/>
+  <path d="M90 226 Q98 220 104 225 Q110 231 106 240 Q100 247 92 244 Q85 241 84 234Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="92" y1="222" x2="96" y2="240" stroke="#5A3010" stroke-width="1"/>
+  <line x1="100" y1="223" x2="102" y2="238" stroke="#5A3010" stroke-width="1"/>
+  <path d="M14 348 Q140 334 266 346 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Juan 14:15</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XVII ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

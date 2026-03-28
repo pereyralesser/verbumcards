@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#FFD700" letter-spacing="2">EL PERDÓN</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#FFF0E0" opacity="0.5" rx="3"/>
+  <text x="38" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <!-- Road path -->
+  <path d="M80 255 Q140 240 200 255 L195 340 Q140 330 85 340Z" fill="#D4A574" opacity="0.3" stroke="#C8A050" stroke-width="1"/>
+  <!-- FATHER figure - standing, arms wide open -->
+  <!-- Head -->
+  <ellipse cx="140" cy="148" rx="18" ry="20" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M122 140 Q126 124 140 121 Q154 124 158 140" fill="#F0F0F0"/>
+  <!-- White beard -->
+  <path d="M124 158 Q126 175 128 184 Q134 192 140 194 Q146 192 152 184 Q154 175 156 158" fill="#F0F0F0" stroke="#E0E0E0" stroke-width="1"/>
+  <circle cx="134" cy="147" r="2.5" fill="#4A3000"/><circle cx="146" cy="147" r="2.5" fill="#4A3000"/>
+  <path d="M130 162 Q140 167 150 162" fill="none" stroke="#8B6914" stroke-width="1.5"/>
+  <!-- Nimbus / halo father -->
+  <circle cx="140" cy="146" r="26" fill="none" stroke="#FFD700" stroke-width="1.5" opacity="0.6"/>
+  <!-- Body - robe with arms fully spread wide, joyful welcoming -->
+  <path d="M122 194 Q118 248 114 310 L166 310 Q162 248 158 194 Z" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <!-- LEFT arm spread wide open -->
+  <path d="M122 210 Q96 205 72 198" fill="none" stroke="#CC2200" stroke-width="12" stroke-linecap="round"/>
+  <path d="M64 192 Q56 186 58 196 Q60 208 70 210 Q80 212 84 205 Q88 197 80 192Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="64" y1="194" x2="68" y2="208" stroke="#5A3010" stroke-width="1"/>
+  <line x1="72" y1="192" x2="74" y2="207" stroke="#5A3010" stroke-width="1"/>
+  <!-- RIGHT arm spread wide open -->
+  <path d="M158 210 Q184 205 208 198" fill="none" stroke="#CC2200" stroke-width="12" stroke-linecap="round"/>
+  <path d="M216 192 Q224 186 222 196 Q220 208 210 210 Q200 212 196 205 Q192 197 200 192Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="216" y1="194" x2="212" y2="208" stroke="#5A3010" stroke-width="1"/>
+  <line x1="208" y1="192" x2="206" y2="207" stroke="#5A3010" stroke-width="1"/>
+  <!-- SON figure - small, bent, approaching, humble posture -->
+  <ellipse cx="165" cy="278" rx="12" ry="14" fill="#C8956A" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M153 272 Q157 260 165 258 Q173 260 177 272" fill="#5A3010"/>
+  <circle cx="161" cy="276" r="1.8" fill="#4A3000"/><circle cx="169" cy="276" r="1.8" fill="#4A3000"/>
+  <!-- Son body strongly bowed/bent forward (returning humble) -->
+  <path d="M153 292 Q148 316 145 345 L182 345 Q181 316 178 292Z" fill="#8B6914" stroke="#6B4F10" stroke-width="1.5"/>
+  <!-- Son head bowed down -->
+  <path d="M153 294 Q145 302 140 310" fill="none" stroke="#8B6914" stroke-width="10" stroke-linecap="round"/>
+  <!-- Son arm reaching out toward father -->
+  <path d="M153 302 Q138 295 128 290" fill="none" stroke="#8B6914" stroke-width="8" stroke-linecap="round"/>
+  <path d="M120 284 Q112 280 114 290 Q116 299 126 300 Q134 300 135 293Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <!-- Embrace rays / light between them -->
+  <g stroke="#FFD700" stroke-width="1.2" opacity="0.35">
+    <line x1="122" y1="210" x2="153" y2="278"/><line x1="140" y1="194" x2="162" y2="270"/>
+    <line x1="158" y1="210" x2="176" y2="278"/>
+  </g>
+  <path d="M14 358 Q140 344 266 356 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Lucas 15:20</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XVI ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

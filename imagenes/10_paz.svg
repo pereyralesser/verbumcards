@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="14" font-weight="bold" fill="#FFD700" letter-spacing="2">LA PAZ</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="220" fill="#87CEEB" opacity="0.4" rx="3"/>
+  <!-- Sun -->
+  <circle cx="140" cy="105" r="42" fill="#FFE44D" opacity="0.5"/>
+  <circle cx="140" cy="105" r="30" fill="#FFD700" stroke="#FFA500" stroke-width="1.5"/>
+  <circle cx="140" cy="105" r="22" fill="#FFEE88"/>
+  <g stroke="#FFA500" stroke-width="2" opacity="0.9">
+    <line x1="140" y1="64" x2="140" y2="50"/><line x1="164" y1="72" x2="172" y2="60"/>
+    <line x1="178" y1="93" x2="192" y2="88"/><line x1="175" y1="122" x2="190" y2="128"/>
+    <line x1="116" y1="72" x2="108" y2="60"/><line x1="102" y1="93" x2="88" y2="88"/>
+    <line x1="105" y1="122" x2="90" y2="128"/>
+  </g>
+  <!-- Stars -->
+  <text x="36" y="88" font-family="serif" font-size="11" fill="#1B3A6B" opacity="0.8">✦</text>
+  <text x="226" y="88" font-family="serif" font-size="11" fill="#1B3A6B" opacity="0.8">✦</text>
+  <text x="26" y="140" font-family="serif" font-size="9" fill="#1B3A6B" opacity="0.7">✦</text>
+  <text x="234" y="140" font-family="serif" font-size="9" fill="#1B3A6B" opacity="0.7">✦</text>
+  <text x="44" y="185" font-family="serif" font-size="9" fill="#1B3A6B" opacity="0.6">✦</text>
+  <text x="220" y="185" font-family="serif" font-size="9" fill="#1B3A6B" opacity="0.6">✦</text>
+  <text x="82" y="232" font-family="serif" font-size="7" fill="#1B3A6B" opacity="0.5">✦</text>
+  <text x="185" y="238" font-family="serif" font-size="7" fill="#1B3A6B" opacity="0.5">✦</text>
+  <text x="116" y="222" font-family="serif" font-size="7" fill="#1B3A6B" opacity="0.4">✦</text>
+  <text x="148" y="228" font-family="serif" font-size="7" fill="#1B3A6B" opacity="0.4">✦</text>
+  <!-- Dove - very clear white bird -->
+  <ellipse cx="140" cy="170" rx="26" ry="16" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <circle cx="158" cy="163" r="13" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <path d="M169 163 L180 159 L178 166Z" fill="#FFA500" stroke="#CC8800" stroke-width="1"/>
+  <circle cx="163" cy="160" r="2.5" fill="#333"/>
+  <circle cx="162" cy="159" r="1" fill="#FFF"/>
+  <!-- Left wing spread -->
+  <path d="M128 166 Q106 150 78 157 Q94 164 112 166 Q120 167 126 167Z" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <path d="M128 166 Q104 147 72 152 Q88 161 108 165" fill="#F0F0F0" opacity="0.8"/>
+  <path d="M108 163 Q96 156 86 159" fill="none" stroke="#BBB" stroke-width="1"/>
+  <path d="M120 165 Q108 158 100 161" fill="none" stroke="#BBB" stroke-width="1"/>
+  <!-- Right wing spread -->
+  <path d="M152 166 Q174 150 202 157 Q186 164 168 166 Q160 167 154 167Z" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <path d="M152 166 Q176 147 208 152 Q192 161 172 165" fill="#F0F0F0" opacity="0.8"/>
+  <path d="M172 163 Q184 156 194 159" fill="none" stroke="#BBB" stroke-width="1"/>
+  <!-- Olive branch - clear green -->
+  <path d="M178 162 Q192 155 204 150 Q196 156 184 162" fill="#3A7A20" stroke="#2E6318" stroke-width="1.5"/>
+  <ellipse cx="188" cy="154" rx="6" ry="3.5" fill="#4CAF50" stroke="#388E3C" stroke-width="1" transform="rotate(-25 188 154)"/>
+  <ellipse cx="196" cy="150" rx="6" ry="3.5" fill="#4CAF50" stroke="#388E3C" stroke-width="1" transform="rotate(-20 196 150)"/>
+  <ellipse cx="192" cy="158" rx="5" ry="3" fill="#388E3C" transform="rotate(-35 192 158)"/>
+  <!-- Columns -->
+  <rect x="20" y="248" width="28" height="152" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <rect x="14" y="238" width="40" height="16" fill="#B8860B" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <rect x="14" y="398" width="40" height="12" fill="#B8860B" rx="1"/>
+  <line x1="30" y1="254" x2="30" y2="398" stroke="#FF3333" stroke-width="1.2" opacity="0.5"/>
+  <line x1="37" y1="254" x2="37" y2="398" stroke="#FF3333" stroke-width="1.2" opacity="0.5"/>
+  <rect x="232" y="248" width="28" height="152" fill="#1B3A6B" stroke="#0F2870" stroke-width="1.5"/>
+  <rect x="226" y="238" width="40" height="16" fill="#B8860B" stroke="#8B6914" stroke-width="1" rx="2"/>
+  <rect x="226" y="398" width="40" height="12" fill="#B8860B" rx="1"/>
+  <line x1="240" y1="254" x2="240" y2="398" stroke="#2A4F8F" stroke-width="1.2" opacity="0.5"/>
+  <line x1="247" y1="254" x2="247" y2="398" stroke="#2A4F8F" stroke-width="1.2" opacity="0.5"/>
+  <!-- Hills / ground -->
+  <path d="M14 335 Q80 316 140 320 Q200 316 266 335 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <!-- Water stream -->
+  <path d="M62 368 Q140 352 218 365" fill="none" stroke="#1B6BB0" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+  <!-- Left figure (man blue) -->
+  <ellipse cx="82" cy="298" rx="15" ry="17" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M67 290 Q72 275 82 273 Q92 275 97 290" fill="#C8A050"/>
+  <circle cx="78" cy="296" r="2.2" fill="#5A3010"/><circle cx="86" cy="296" r="2.2" fill="#5A3010"/>
+  <path d="M77 305 Q82 309 87 305" fill="none" stroke="#5A3010" stroke-width="1.2"/>
+  <path d="M67 315 Q65 352 62 392 L102 392 Q100 352 97 315 Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <path d="M67 332 Q58 342 50 348" fill="none" stroke="#1B3A6B" stroke-width="3" stroke-linecap="round"/>
+  <!-- Left praying hands raised - clear -->
+  <path d="M72 330 Q82 315 92 330" fill="none" stroke="#D4A574" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="72" cy="332" rx="7" ry="5" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/>
+  <ellipse cx="92" cy="332" rx="7" ry="5" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/>
+  <!-- Right figure (woman red) -->
+  <path d="M190" fill="none"/>
+  <path d="M184 295 Q188 280 198 278 Q210 278 213 295Z" fill="#B8860B" stroke="#8B6914" stroke-width="1"/>
+  <rect x="182" y="291" width="30" height="5" fill="#8B6914" rx="1"/>
+  <ellipse cx="198" cy="306" rx="15" ry="17" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <circle cx="194" cy="304" r="2.2" fill="#5A3010"/><circle cx="202" cy="304" r="2.2" fill="#5A3010"/>
+  <path d="M193 314 Q198 318 203 314" fill="none" stroke="#5A3010" stroke-width="1.2"/>
+  <path d="M183 323 Q181 358 179 392 L217 392 Q215 358 213 323 Z" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <!-- Right praying hands raised - clear -->
+  <path d="M188 338 Q198 323 208 338" fill="none" stroke="#D4A574" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="188" cy="340" rx="7" ry="5" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/>
+  <ellipse cx="208" cy="340" rx="7" ry="5" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Juan 14:27</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ X ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

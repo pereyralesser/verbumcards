@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#FFD700" letter-spacing="2">LA PERSEVERANCIA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="190" fill="#E8F0FB" opacity="0.5" rx="3"/>
+  <!-- Crowd of witnesses - suggested as semicircle of small figures far back -->
+  <g opacity="0.35">
+    <ellipse cx="60" cy="108" rx="8" ry="10" fill="#8B6914"/>
+    <ellipse cx="84" cy="102" rx="8" ry="10" fill="#CC2200"/>
+    <ellipse cx="108" cy="98" rx="8" ry="10" fill="#1B3A6B"/>
+    <ellipse cx="132" cy="96" rx="8" ry="10" fill="#8B6914"/>
+    <ellipse cx="156" cy="98" rx="8" ry="10" fill="#3A7A20"/>
+    <ellipse cx="180" cy="102" rx="8" ry="10" fill="#CC2200"/>
+    <ellipse cx="204" cy="108" rx="8" ry="10" fill="#1B3A6B"/>
+    <ellipse cx="228" cy="115" rx="8" ry="10" fill="#8B6914"/>
+  </g>
+  <!-- Track / path -->
+  <path d="M14 280 Q140 268 266 280 L266 320 Q140 308 14 320Z" fill="#D4A574" opacity="0.4" stroke="#C8A050" stroke-width="1"/>
+  <!-- Track lane lines -->
+  <line x1="14" y1="295" x2="266" y2="295" stroke="#C8A050" stroke-width="1" stroke-dasharray="12,8" opacity="0.5"/>
+  <!-- Ground -->
+  <path d="M14 350 Q140 336 266 348 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <!-- Stars motivation -->
+  <text x="38" y="145" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="145" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <!-- RUNNER figure - clear running posture, leaning forward -->
+  <!-- Head -->
+  <ellipse cx="158" cy="188" rx="16" ry="18" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M142 180 Q147 165 158 163 Q169 165 174 180" fill="#6B3A00"/>
+  <circle cx="154" cy="186" r="2.2" fill="#5A3010"/><circle cx="162" cy="186" r="2.2" fill="#5A3010"/>
+  <!-- Body strongly leaning forward (runner) -->
+  <path d="M142 206 Q128 240 124 285 L164 290 Q168 248 174 206Z" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <!-- Front arm swinging forward -->
+  <path d="M142 220 Q118 210 100 200" fill="none" stroke="#CC2200" stroke-width="10" stroke-linecap="round"/>
+  <path d="M94 194 Q86 188 88 198 Q90 208 100 210 Q110 212 114 204 Q118 196 110 192Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="94" y1="196" x2="100" y2="208" stroke="#5A3010" stroke-width="1"/>
+  <line x1="102" y1="194" x2="106" y2="206" stroke="#5A3010" stroke-width="1"/>
+  <!-- Back arm swinging back -->
+  <path d="M174 220 Q192 232 206 238" fill="none" stroke="#CC2200" stroke-width="10" stroke-linecap="round"/>
+  <!-- Running legs - stride clearly visible -->
+  <!-- Front leg forward -->
+  <path d="M134 285 Q122 308 112 335" fill="none" stroke="#CC2200" stroke-width="11" stroke-linecap="round"/>
+  <path d="M112 335 Q100 345 90 340 Q82 335 88 326 Q94 316 106 320 Q112 322 114 332" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <!-- Back leg behind -->
+  <path d="M158 288 Q170 310 175 340" fill="none" stroke="#8B0000" stroke-width="10" stroke-linecap="round"/>
+  <path d="M175 340 Q180 352 192 350 Q202 348 200 338 Q198 326 186 326 Q178 326 176 336" fill="#8B0000" stroke="#6B0000" stroke-width="1.5"/>
+  <!-- Motion lines behind runner -->
+  <g stroke="#B8860B" stroke-width="1.5" opacity="0.4">
+    <line x1="140" y1="205" x2="112" y2="207"/><line x1="144" y1="215" x2="116" y2="218"/>
+    <line x1="138" y1="225" x2="110" y2="229"/><line x1="128" y1="255" x2="100" y2="260"/>
+  </g>
+  <!-- Goal line ahead -->
+  <line x1="52" y1="265" x2="52" y2="320" stroke="#FFD700" stroke-width="3"/>
+  <rect x="44" y="264" width="16" height="8" fill="#FFD700" stroke="#B8860B" stroke-width="1"/>
+  <rect x="44" y="272" width="16" height="8" fill="#8B0000"/>
+  <rect x="44" y="280" width="16" height="8" fill="#FFD700"/>
+  <!-- Crown at finish (prize) -->
+  <path d="M30 260 L35 248 L42 258 L48 244 L54 256 L60 244 L66 258 L72 248 L77 260 Z" fill="#FFD700" stroke="#B8860B" stroke-width="1"/>
+  <rect x="30" y="258" width="47" height="6" fill="#B8860B" rx="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Hebreos 12:1</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XIV ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

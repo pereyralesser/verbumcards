@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#FFD700" letter-spacing="2">LA SOLIDARIDAD</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#E8F0FB" opacity="0.4" rx="3"/>
+  <text x="38" y="90" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="90" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <!-- CIRCLE OF HANDS - the central clear symbol -->
+  <!-- 6 hands forming a visible circle, each from a different figure -->
+  <!-- Hand 1 top center -->
+  <path d="M140 115 Q150 108 160 113 Q168 120 165 130 Q160 140 150 140 Q140 140 136 132 Q132 122 140 115Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.8"/>
+  <line x1="148" y1="108" x2="150" y2="122" stroke="#5A3010" stroke-width="1"/>
+  <line x1="156" y1="110" x2="158" y2="124" stroke="#5A3010" stroke-width="1"/>
+  <line x1="162" y1="116" x2="162" y2="130" stroke="#5A3010" stroke-width="1"/>
+  <!-- Hand 2 top right -->
+  <path d="M195 148 Q205 140 215 145 Q222 152 219 163 Q214 172 204 172 Q194 172 191 163 Q188 153 195 148Z" fill="#C8956A" stroke="#5A3010" stroke-width="1.8"/>
+  <line x1="204" y1="140" x2="206" y2="154" stroke="#5A3010" stroke-width="1"/>
+  <line x1="211" y1="142" x2="213" y2="156" stroke="#5A3010" stroke-width="1"/>
+  <!-- Hand 3 bottom right -->
+  <path d="M196 210 Q206 204 215 210 Q222 217 218 228 Q212 237 202 236 Q192 235 189 226 Q187 216 196 210Z" fill="#D4B896" stroke="#5A3010" stroke-width="1.8"/>
+  <line x1="205" y1="204" x2="206" y2="218" stroke="#5A3010" stroke-width="1"/>
+  <line x1="212" y1="208" x2="213" y2="222" stroke="#5A3010" stroke-width="1"/>
+  <!-- Hand 4 bottom center -->
+  <path d="M140 245 Q150 240 158 246 Q164 253 160 263 Q154 271 144 270 Q134 269 131 260 Q129 250 140 245Z" fill="#C8956A" stroke="#5A3010" stroke-width="1.8"/>
+  <line x1="148" y1="240" x2="150" y2="254" stroke="#5A3010" stroke-width="1"/>
+  <line x1="155" y1="242" x2="156" y2="256" stroke="#5A3010" stroke-width="1"/>
+  <!-- Hand 5 bottom left -->
+  <path d="M84 210 Q94 204 103 210 Q110 218 106 228 Q100 237 90 236 Q80 234 77 225 Q75 215 84 210Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.8"/>
+  <line x1="92" y1="204" x2="94" y2="218" stroke="#5A3010" stroke-width="1"/>
+  <line x1="100" y1="207" x2="101" y2="220" stroke="#5A3010" stroke-width="1"/>
+  <!-- Hand 6 top left -->
+  <path d="M65 148 Q75 140 85 145 Q92 152 89 162 Q84 172 74 172 Q64 172 61 163 Q58 153 65 148Z" fill="#C8956A" stroke="#5A3010" stroke-width="1.8"/>
+  <line x1="73" y1="140" x2="75" y2="154" stroke="#5A3010" stroke-width="1"/>
+  <line x1="80" y1="142" x2="82" y2="156" stroke="#5A3010" stroke-width="1"/>
+  <!-- Arms connecting to figures around the circle -->
+  <!-- Top arm -->
+  <line x1="148" y1="135" x2="140" y2="158" stroke="#D4A574" stroke-width="8" stroke-linecap="round"/>
+  <!-- Top-right arm -->
+  <line x1="205" y1="168" x2="198" y2="192" stroke="#C8956A" stroke-width="8" stroke-linecap="round"/>
+  <!-- Bottom-right arm -->
+  <line x1="202" y1="232" x2="192" y2="248" stroke="#D4B896" stroke-width="8" stroke-linecap="round"/>
+  <!-- Bottom arm -->
+  <line x1="148" y1="262" x2="140" y2="245" stroke="#C8956A" stroke-width="8" stroke-linecap="round"/>
+  <!-- Bottom-left arm -->
+  <line x1="88" y1="228" x2="96" y2="246" stroke="#D4A574" stroke-width="8" stroke-linecap="round"/>
+  <!-- Top-left arm -->
+  <line x1="74" y1="168" x2="82" y2="190" stroke="#C8956A" stroke-width="8" stroke-linecap="round"/>
+  <!-- Center circle glow -->
+  <circle cx="140" cy="190" r="28" fill="none" stroke="#FFD700" stroke-width="1.5" opacity="0.4" stroke-dasharray="6,4"/>
+  <circle cx="140" cy="190" r="16" fill="#FFD700" opacity="0.15"/>
+  <!-- Cross in center -->
+  <line x1="140" y1="178" x2="140" y2="202" stroke="#B8860B" stroke-width="2.5"/>
+  <line x1="128" y1="190" x2="152" y2="190" stroke="#B8860B" stroke-width="2.5"/>
+  <!-- Figures around circle - small heads to indicate people -->
+  <ellipse cx="140" cy="100" rx="10" ry="12" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/><!-- top -->
+  <ellipse cx="215" cy="135" rx="10" ry="12" fill="#C8956A" stroke="#5A3010" stroke-width="1.2"/><!-- top right -->
+  <ellipse cx="215" cy="225" rx="10" ry="12" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/><!-- bot right -->
+  <ellipse cx="140" cy="285" rx="10" ry="12" fill="#C8956A" stroke="#5A3010" stroke-width="1.2"/><!-- bot -->
+  <ellipse cx="65" cy="225" rx="10" ry="12" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/><!-- bot left -->
+  <ellipse cx="65" cy="135" rx="10" ry="12" fill="#C8956A" stroke="#5A3010" stroke-width="1.2"/><!-- top left -->
+  <path d="M14 330 Q140 315 266 328 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Gálatas 6:2</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XIX ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#FFD700" letter-spacing="2">LA SABIDURÍA</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <!-- Rays -->
+  <g stroke="#B8860B" stroke-width="1.2" opacity="0.5">
+    <line x1="140" y1="68" x2="140" y2="82"/><line x1="162" y1="72" x2="170" y2="82"/>
+    <line x1="178" y1="82" x2="188" y2="90"/><line x1="118" y1="72" x2="110" y2="82"/>
+    <line x1="102" y1="82" x2="92" y2="90"/>
+  </g>
+  <!-- Flame -->
+  <path d="M140 90 C150 110 166 126 158 152 C153 167 140 172 140 172 C140 172 127 167 122 152 C114 126 130 110 140 90Z" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <path d="M140 108 C147 122 155 136 151 151 C148 160 140 164 140 164 C140 164 132 160 129 151 C125 136 133 122 140 108Z" fill="#FF7700" opacity="0.85"/>
+  <path d="M140 125 C143 134 146 143 144 151 C143 156 140 159 140 159 C140 159 137 156 136 151 C134 143 137 134 140 125Z" fill="#FFD700" opacity="0.8"/>
+  <!-- Chalice -->
+  <path d="M108 172 Q106 162 120 159 L160 159 Q174 162 172 172 L165 202 Q140 210 115 202 Z" fill="#B8860B" stroke="#8B6914" stroke-width="1.5"/>
+  <rect x="134" y="202" width="12" height="20" fill="#8B6914" stroke="#6B4F10" stroke-width="1"/>
+  <path d="M116 222 L164 222 L166 230 L114 230 Z" fill="#8B6914" stroke="#6B4F10" stroke-width="1"/>
+  <!-- Open Book -->
+  <path d="M68 262 L140 248 L212 262 L212 312 L140 298 L68 312 Z" fill="#F5F0E0" stroke="#8B6914" stroke-width="1.5"/>
+  <line x1="140" y1="248" x2="140" y2="298" stroke="#8B0000" stroke-width="2"/>
+  <line x1="78" y1="267" x2="137" y2="254" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="78" y1="274" x2="137" y2="261" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="78" y1="281" x2="137" y2="268" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="78" y1="288" x2="137" y2="275" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="143" y1="254" x2="202" y2="267" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="143" y1="261" x2="202" y2="274" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="143" y1="268" x2="202" y2="281" stroke="#C0A882" stroke-width="0.9"/>
+  <line x1="143" y1="275" x2="202" y2="288" stroke="#C0A882" stroke-width="0.9"/>
+  <!-- Pillars -->
+  <rect x="28" y="148" width="24" height="130" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <rect x="22" y="140" width="36" height="14" fill="#1B3A6B" rx="2"/>
+  <rect x="22" y="276" width="36" height="10" fill="#1B3A6B" rx="1"/>
+  <line x1="36" y1="154" x2="36" y2="276" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="43" y1="154" x2="43" y2="276" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="50" y1="154" x2="50" y2="276" stroke="#2A4F8F" stroke-width="1.2"/>
+  <rect x="228" y="148" width="24" height="130" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <rect x="222" y="140" width="36" height="14" fill="#1B3A6B" rx="2"/>
+  <rect x="222" y="276" width="36" height="10" fill="#1B3A6B" rx="1"/>
+  <line x1="232" y1="154" x2="232" y2="276" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="239" y1="154" x2="239" y2="276" stroke="#2A4F8F" stroke-width="1.2"/>
+  <line x1="246" y1="154" x2="246" y2="276" stroke="#2A4F8F" stroke-width="1.2"/>
+  <!-- Hands holding book - very clear -->
+  <path d="M68 320 Q64 308 72 302 Q82 296 92 302 Q100 296 108 302 Q116 296 122 304 Q126 298 130 307 Q133 315 129 322 Q120 330 98 328 Q76 326 68 320Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="92" y1="302" x2="94" y2="320" stroke="#5A3010" stroke-width="1"/>
+  <line x1="108" y1="302" x2="109" y2="318" stroke="#5A3010" stroke-width="1"/>
+  <line x1="122" y1="304" x2="122" y2="318" stroke="#5A3010" stroke-width="1"/>
+  <path d="M212 320 Q216 308 208 302 Q198 296 188 302 Q180 296 172 302 Q164 296 158 304 Q154 298 150 307 Q147 315 151 322 Q160 330 182 328 Q204 326 212 320Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="188" y1="302" x2="186" y2="320" stroke="#5A3010" stroke-width="1"/>
+  <line x1="172" y1="302" x2="171" y2="318" stroke="#5A3010" stroke-width="1"/>
+  <line x1="158" y1="304" x2="158" y2="318" stroke="#5A3010" stroke-width="1"/>
+  <path d="M14 345 Q140 330 266 342 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="55" y="108" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="210" y="108" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">Santiago 1:5</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ I ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="bold" fill="#FFD700" letter-spacing="2">LA GRATITUD</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <!-- Sun -->
+  <circle cx="200" cy="108" r="30" fill="#FFD700" stroke="#FFA500" stroke-width="1.5"/>
+  <circle cx="200" cy="108" r="22" fill="#FFE44D"/>
+  <circle cx="195" cy="105" r="2.5" fill="#8B6914"/><circle cx="205" cy="105" r="2.5" fill="#8B6914"/>
+  <path d="M193 113 Q200 118 207 113" fill="none" stroke="#8B6914" stroke-width="1.5"/>
+  <g stroke="#FFA500" stroke-width="2" opacity="0.8">
+    <line x1="200" y1="70" x2="200" y2="60"/><line x1="222" y1="79" x2="230" y2="72"/>
+    <line x1="234" y1="100" x2="244" y2="98"/><line x1="225" y1="125" x2="233" y2="131"/>
+    <line x1="178" y1="79" x2="170" y2="72"/><line x1="166" y1="100" x2="156" y2="98"/>
+  </g>
+  <!-- Stars -->
+  <text x="38" y="108" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="38" y="170" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="228" y="155" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <!-- Figure with nimbus -->
+  <circle cx="108" cy="148" r="20" fill="none" stroke="#FFD700" stroke-width="2"/>
+  <ellipse cx="108" cy="148" rx="15" ry="17" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M93 141 Q97 125 108 123 Q119 125 123 141" fill="#6B3A00"/>
+  <circle cx="103" cy="146" r="2" fill="#5A3010"/><circle cx="113" cy="146" r="2" fill="#5A3010"/>
+  <path d="M102 154 Q108 158 114 154" fill="none" stroke="#5A3010" stroke-width="1.2"/>
+  <!-- Body blue robe -->
+  <path d="M93 165 Q90 220 88 295 L128 295 Q126 220 123 165 Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1"/>
+  <!-- Right arm raised holding grapes -->
+  <path d="M123 185 Q148 172 162 160" fill="none" stroke="#1B3A6B" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="164" cy="158" rx="9" ry="6" fill="#D4A574" stroke="#5A3010" stroke-width="1.2"/>
+  <!-- Grape bunch - clear -->
+  <g fill="#6B1FA0" stroke="#4A1070" stroke-width="0.8">
+    <circle cx="164" cy="135" r="6"/><circle cx="156" cy="142" r="6"/><circle cx="172" cy="142" r="6"/>
+    <circle cx="160" cy="151" r="6"/><circle cx="168" cy="151" r="6"/><circle cx="164" cy="160" r="5.5"/>
+  </g>
+  <line x1="164" y1="129" x2="164" y2="118" stroke="#3A7A20" stroke-width="2"/>
+  <path d="M164 122 Q174 114 178 105 Q172 112 164 118" fill="#3A7A20"/>
+  <path d="M164 122 Q154 114 150 105 Q156 112 164 118" fill="#3A7A20"/>
+  <!-- Left hand open blessing -->
+  <path d="M93 195 Q72 188 60 178" fill="none" stroke="#1B3A6B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M50 170 Q46 176 48 186 Q52 196 62 197 Q72 198 76 190 Q80 182 76 172 Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="52" y1="174" x2="60" y2="194" stroke="#5A3010" stroke-width="0.8"/>
+  <line x1="62" y1="172" x2="66" y2="193" stroke="#5A3010" stroke-width="0.8"/>
+  <line x1="70" y1="172" x2="72" y2="190" stroke="#5A3010" stroke-width="0.8"/>
+  <!-- Basket of fruits -->
+  <path d="M85 262 Q82 250 140 246 Q198 250 195 262 L188 298 Q140 306 92 298 Z" fill="#8B6914" stroke="#6B4F10" stroke-width="1.5"/>
+  <ellipse cx="140" cy="262" rx="55" ry="8" fill="#B8860B" stroke="#8B6914" stroke-width="1"/>
+  <rect x="133" y="298" width="14" height="16" fill="#6B4F10"/>
+  <ellipse cx="140" cy="314" rx="20" ry="5" fill="#6B4F10"/>
+  <!-- Fruits -->
+  <circle cx="120" cy="256" r="14" fill="#CC2200" stroke="#8B0000" stroke-width="1"/>
+  <circle cx="142" cy="251" r="13" fill="#FF8800" stroke="#CC5500" stroke-width="1"/>
+  <circle cx="162" cy="255" r="12" fill="#8B0000" stroke="#6B0000" stroke-width="1"/>
+  <circle cx="131" cy="244" r="10" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <line x1="120" y1="242" x2="120" y2="234" stroke="#3A7A20" stroke-width="1.5"/>
+  <!-- Ground -->
+  <path d="M14 330 Q140 315 266 328 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">1 Tesalonicenses 5:18</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ II ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>

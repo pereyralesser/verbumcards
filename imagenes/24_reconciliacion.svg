@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 480" width="280" height="480">
+  <rect width="280" height="480" fill="#FFF8EE" rx="6"/>
+  <rect x="5" y="5" width="270" height="470" fill="none" stroke="#8B6914" stroke-width="2.5" rx="5"/>
+  <rect x="11" y="11" width="258" height="458" fill="none" stroke="#8B6914" stroke-width="1" rx="3" opacity="0.4"/>
+  <rect x="5" y="5" width="270" height="46" fill="#8B0000" rx="5"/>
+  <rect x="5" y="40" width="270" height="11" fill="#8B0000"/>
+  <text x="140" y="33" text-anchor="middle" font-family="Georgia,serif" font-size="12" font-weight="bold" fill="#FFD700" letter-spacing="2">LA RECONCILIACIÓN</text>
+  <text x="18" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+  <text x="252" y="70" font-family="serif" font-size="11" fill="#B8860B" opacity="0.7">✦</text>
+
+  <rect x="14" y="58" width="252" height="195" fill="#E8F5FF" opacity="0.4" rx="3"/>
+  <text x="38" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="224" y="92" font-family="serif" font-size="10" fill="#B8860B" opacity="0.6">✦</text>
+  <text x="38" y="148" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="224" y="148" font-family="serif" font-size="8" fill="#B8860B" opacity="0.5">✦</text>
+  <!-- Dove above center - reconciliation from above -->
+  <ellipse cx="140" cy="98" rx="16" ry="10" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <circle cx="150" cy="94" r="8" fill="#FFFFFF" stroke="#C8C8B8" stroke-width="1.5"/>
+  <path d="M156 94 L165 91 L163 97Z" fill="#FFA500"/>
+  <circle cx="153" cy="92" r="1.8" fill="#333"/>
+  <path d="M132 95 Q116 86 104 91 Q116 97 130 96Z" fill="#FFFFFF" stroke="#CCC" stroke-width="1"/>
+  <path d="M148 95 Q164 86 176 91 Q164 97 150 96Z" fill="#FFFFFF" stroke="#CCC" stroke-width="1"/>
+  <!-- Olive branch -->
+  <path d="M163 93 Q174 87 184 84 Q177 90 167 94" fill="#3A7A20"/>
+  <ellipse cx="172" cy="87" rx="5" ry="3" fill="#4CAF50" transform="rotate(-25 172 87)"/>
+  <ellipse cx="180" cy="84" rx="5" ry="3" fill="#4CAF50" transform="rotate(-20 180 84)"/>
+  <!-- RIVER between two figures - flows freely, clear blue -->
+  <path d="M82 255 Q140 240 198 255 L198 340 Q140 325 82 340Z" fill="#1B6BB0" opacity="0.55" stroke="#0F4F8B" stroke-width="1.5"/>
+  <!-- River waves -->
+  <path d="M90 270 Q115 263 140 268 Q165 273 190 266" fill="none" stroke="#87CEEB" stroke-width="2" opacity="0.7"/>
+  <path d="M86 288 Q115 280 140 285 Q165 290 194 282" fill="none" stroke="#87CEEB" stroke-width="1.5" opacity="0.6"/>
+  <path d="M84 308 Q115 300 140 305 Q165 310 196 302" fill="none" stroke="#87CEEB" stroke-width="1.5" opacity="0.5"/>
+  <!-- Ground -->
+  <path d="M14 355 Q140 340 266 353 L266 418 L14 418 Z" fill="#3A7A20" stroke="#2E6318" stroke-width="1"/>
+  <!-- LEFT FIGURE (approaching from left) - one hand extended forward -->
+  <ellipse cx="62" cy="200" rx="15" ry="17" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M47 192 Q52 177 62 175 Q72 177 77 192" fill="#8B4513"/>
+  <circle cx="58" cy="198" r="2" fill="#5A3010"/><circle cx="66" cy="198" r="2" fill="#5A3010"/>
+  <path d="M56 210 Q62 215 68 210" fill="none" stroke="#5A3010" stroke-width="1.2"/>
+  <path d="M47 217 Q44 260 42 310 L82 310 Q80 260 77 217Z" fill="#1B3A6B" stroke="#0F2870" stroke-width="1.5"/>
+  <!-- Left arm extended forward in handshake gesture -->
+  <path d="M77 235 Q98 228 112 222" fill="none" stroke="#1B3A6B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M110 216 Q120 210 126 215 Q132 221 128 230 Q123 238 113 236 Q104 233 103 225Z" fill="#D4A574" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="112" y1="212" x2="116" y2="230" stroke="#5A3010" stroke-width="1"/>
+  <line x1="120" y1="211" x2="122" y2="228" stroke="#5A3010" stroke-width="1"/>
+  <!-- RIGHT FIGURE (approaching from right) - hand extended toward left -->
+  <ellipse cx="218" cy="200" rx="15" ry="17" fill="#C8956A" stroke="#5A3010" stroke-width="1.5"/>
+  <path d="M203 192 Q208 177 218 175 Q228 177 233 192" fill="#5A3010"/>
+  <circle cx="214" cy="198" r="2" fill="#5A3010"/><circle cx="222" cy="198" r="2" fill="#5A3010"/>
+  <path d="M212 210 Q218 215 224 210" fill="none" stroke="#5A3010" stroke-width="1.2"/>
+  <path d="M203 217 Q200 260 198 310 L238 310 Q236 260 233 217Z" fill="#CC2200" stroke="#8B0000" stroke-width="1.5"/>
+  <!-- Right arm extended forward in handshake gesture -->
+  <path d="M203 235 Q182 228 168 222" fill="none" stroke="#CC2200" stroke-width="10" stroke-linecap="round"/>
+  <path d="M170 216 Q160 210 154 215 Q148 221 152 230 Q157 238 167 236 Q176 233 177 225Z" fill="#C8956A" stroke="#5A3010" stroke-width="1.5"/>
+  <line x1="168" y1="212" x2="164" y2="230" stroke="#5A3010" stroke-width="1"/>
+  <line x1="160" y1="211" x2="158" y2="228" stroke="#5A3010" stroke-width="1"/>
+  <!-- HANDSHAKE over the river - clear clasped hands in the center -->
+  <path d="M126 242 Q134 236 140 238 Q146 236 154 242 Q156 252 148 258 Q140 264 132 258 Q124 252 126 242Z" fill="#D4A574" stroke="#5A3010" stroke-width="2"/>
+  <!-- Clasped fingers detail -->
+  <line x1="128" y1="244" x2="126" y2="256" stroke="#5A3010" stroke-width="1"/>
+  <line x1="135" y1="238" x2="134" y2="252" stroke="#5A3010" stroke-width="1"/>
+  <line x1="145" y1="238" x2="146" y2="252" stroke="#5A3010" stroke-width="1"/>
+  <line x1="152" y1="244" x2="154" y2="256" stroke="#5A3010" stroke-width="1"/>
+  <!-- Light rays from handshake area - reconciliation light -->
+  <g stroke="#FFD700" stroke-width="1.2" opacity="0.4">
+    <line x1="140" y1="238" x2="120" y2="210"/><line x1="140" y1="238" x2="140" y2="208"/>
+    <line x1="140" y1="238" x2="160" y2="210"/>
+  </g>
+  <text x="140" y="442" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#8B0000" font-style="italic">2 Corintios 5:18-19</text>
+  <text x="140" y="462" text-anchor="middle" font-family="Georgia,serif" font-size="11" fill="#B8860B">✦ XXIV ✦</text>
+  <text x="18" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+  <text x="250" y="430" font-family="serif" font-size="10" fill="#B8860B" opacity="0.5">✦</text>
+</svg>
